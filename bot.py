@@ -4,8 +4,8 @@ import yt_dlp
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 # ====== CONFIG ======
-TOKEN = "8269506748:AAEZHgE2Kz0Bya-9yONgztHmzKzNleT4PU8"  # <-- bu yerga bot tokeningizni yozing
-ADMIN_CHAT_ID =376611398   # <-- bu yerga o'z Telegram ID'ingizni yozing
+TOKEN = "8269506748:AAEZHgE2Kz0Bya-9yONgztHmzKzNleT4PU8" 
+ADMIN_CHAT_ID =376611398 
 
 DOWNLOAD_DIR = "downloads"
 os.makedirs(DOWNLOAD_DIR, exist_ok=True)
